@@ -93,5 +93,4 @@ ExecuTorch 1.5.1. See `requirements.txt`.
 
 - Prorun seeds differ only by shuffle order; the teacher is a single fine-tune
   (limitation stated in the paper).
-- License: to be chosen by the authors (the paper itself will appear under CC-BY per
-  journal policy).
+- License: MIT.
