@@ -1,0 +1,4 @@
+{"tag": "soda_teacher_640", "imgsz": 640, "n_det": 1315964, "AP50_person": 0.1876, "AP50_vehicle": 0.488, "AP50": 0.3378}
+{"tag": "soda_mix05_640", "imgsz": 640, "n_det": 1320463, "AP50_person": 0.1804, "AP50_vehicle": 0.4891, "AP50": 0.3347}
+{"tag": "soda_teacher_1280", "imgsz": 1280, "n_det": 1294836, "AP50_person": 0.2459, "AP50_vehicle": 0.2631, "AP50": 0.2545}
+{"tag": "soda_mix05_1280", "imgsz": 1280, "n_det": 1312109, "AP50_person": 0.2438, "AP50_vehicle": 0.2665, "AP50": 0.2551}

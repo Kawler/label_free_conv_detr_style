@@ -1,0 +1,14 @@
+{"device": "OnePlus Pad 2 (SM8650, Adreno 750, Hexagon v75), Android 16", "stack": "LiteRT 2.3.2 CompiledModel (стек приложения DroneTerminalObjectDetection), fp32, imgsz 640, CPU numThreads=4, HTP HIGH_PERFORMANCE", "harness": "detection-litert androidTest BenchInstrumentedTest, warmup 5, n=30, медиана", "parity": "GDN torch-vs-fla 5e-8; student_ff.tflite-vs-torch 1.5e-6"}
+{"model": "teacher_ff", "acc": "CPU", "median_ms": 2562, "p10_ms": 2160, "p90_ms": 2598, "status": "ok"}
+{"model": "teacher_ff", "acc": "GPU", "status": "fail", "err": "Failed to compile model (RT-DETR граф не поддерживается GPU-акселератором LiteRT 2.x)"}
+{"model": "teacher_ff", "acc": "NPU", "median_ms": 2934, "status": "fallback", "note": "QNN-плагин не применился ('No compiler plugin found' в логах, даже на yolov8n из стенда приложения) -> откат на XNNPACK (1465/2866 узлов); латентность = CPU+оверхед"}
+{"model": "student_ff", "acc": "CPU", "median_ms": 2827, "p10_ms": 2682, "p90_ms": 2850, "status": "ok"}
+{"model": "student_ff", "acc": "GPU", "status": "fail", "err": "Failed to compile model"}
+{"model": "student_ff", "acc": "NPU", "median_ms": 5835, "status": "fallback", "note": "откат на XNNPACK"}
+{"model": "student_stream", "acc": "CPU", "median_ms": 2588, "p10_ms": 2194, "p90_ms": 2641, "status": "ok", "note": "2 входа (image+state 128КБ) / 2 выхода"}
+{"model": "student_stream", "acc": "GPU", "status": "fail", "err": "Failed to compile model"}
+{"model": "student_stream", "acc": "NPU", "median_ms": 2959, "status": "fallback", "note": "откат на XNNPACK"}
+{"verdict": "на борту конверсия нейтральна по латентности (stream 2588 vs teacher 2562 мс, в шуме); мобильные GPU/NPU-компиляторы не берут граф DETR-семейства ни у учителя, ни у студента; полный прогон 9 клеток одним процессом рвётся lmkd - клетки гонять отдельными запусками"}
+{"model": "teacher_ff_fp16_deadtopk", "acc": "NPU", "status": "fail", "err": "Failed to invoke", "note": "контроль 09.12: fp16 weight-only на не патченном хед -> тот же No memHandle-класс отказа (контроль 08.12 + повтор 09.12)"}
+{"model": "teacher_ff4_fp16", "acc": "NPU", "status": "fail", "err": "Failed to invoke", "note": "ff4 (dead-TopK обход) + fp16 weight-only: prepare 5,2 мин, invoke fail; DSP-лог НОВЫЙ режим: Failed to register mem 0x1f43 / rpc buffer mapping map result 8 / IHtpMemory::mapOnNsp fd 811 (не DMA 1100, не No memHandle) – fp16 смещает стену с исполнения на регистрацию буферов"}
+{"verdict": "ff4+fp16 не снимает HTP-стену: отказ сместился на memHandle-регистрацию (0x1f43); DETR-класс на HTP остаётся недоступен, следующий кандидат – int8 PT2E / урезанный repro "}

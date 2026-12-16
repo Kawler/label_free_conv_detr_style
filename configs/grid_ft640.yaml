@@ -1,0 +1,9 @@
+# Сетка с ДООБУЧЕННЫМ учителем, 640px (для таблиц статьи). Интерфейс=выход AIFI.
+# Полная разморозка lr 1e-4; + аблация gates-only lr 1e-3.
+cells:
+  - {name: ft6_mix0_full,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt}
+  - {name: ft6_mix025_full,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt}
+  - {name: ft6_mix05_full,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt}
+  - {name: ft6_mix075_full,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt}
+  - {name: ft6_mix0_kda,     mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt}
+  - {name: ft6_mix0_gates,   mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.001, gates_only: true, teacher: runs/teacher_ft_visdrone/weights/best.pt}

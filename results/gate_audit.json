@@ -1,0 +1,54 @@
+{
+ "init": {
+  "g": -0.01815,
+  "retention": 0.98201,
+  "half_life_tokens": 38.2,
+  "beta": 0.881
+ },
+ "heads": [
+  {
+   "head": 0,
+   "g_mean": -0.01322,
+   "g_min": -0.01994,
+   "g_max": -0.00229,
+   "retention_per_token": 0.98687,
+   "half_life_tokens": 52.5,
+   "retention_frame_640": 0.005061,
+   "retention_frame_1280": 6.563e-10,
+   "beta_mean": 0.8096
+  },
+  {
+   "head": 1,
+   "g_mean": -0.01379,
+   "g_min": -0.02669,
+   "g_max": -0.00493,
+   "retention_per_token": 0.9863,
+   "half_life_tokens": 50.2,
+   "retention_frame_640": 0.004014,
+   "retention_frame_1280": 2.596e-10,
+   "beta_mean": 0.8027
+  },
+  {
+   "head": 2,
+   "g_mean": -0.01951,
+   "g_min": -0.0692,
+   "g_max": -0.01267,
+   "retention_per_token": 0.98068,
+   "half_life_tokens": 35.5,
+   "retention_frame_640": 0.000408,
+   "retention_frame_1280": 2.774e-14,
+   "beta_mean": 0.7983
+  },
+  {
+   "head": 3,
+   "g_mean": -0.01826,
+   "g_min": -0.06775,
+   "g_max": -0.00511,
+   "retention_per_token": 0.9819,
+   "half_life_tokens": 38.0,
+   "retention_frame_640": 0.000672,
+   "retention_frame_1280": 2.042e-13,
+   "beta_mean": 0.8066
+  }
+ ]
+}

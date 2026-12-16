@@ -1,0 +1,33 @@
+# 1.6: повторные прогоны ключевых ячеек (n=3, сида 1/2/3) для bootstrap-ДИ.
+# Тот же протокол, что grid_ft640/ft1280; имена r6_*/r12_* не пересекаются со старыми.
+cells:
+  - {name: r6_mix0_s1,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_mix025_s1,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_mix05_s1,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_mix075_s1,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_kda_s1,     mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_gates_s1,   mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.001, gates_only: true, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r12_mix0_s1,   mix: 0.0,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r12_mix05_s1,  mix: 0.5,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r12_mix075_s1, mix: 0.75, kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r12_kda_s1,    mix: 0.0,  kernel: kda, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 1}
+  - {name: r6_mix0_s2,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_mix025_s2,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_mix05_s2,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_mix075_s2,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_kda_s2,     mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_gates_s2,   mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.001, gates_only: true, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r12_mix0_s2,   mix: 0.0,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r12_mix05_s2,  mix: 0.5,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r12_mix075_s2, mix: 0.75, kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r12_kda_s2,    mix: 0.0,  kernel: kda, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 2}
+  - {name: r6_mix0_s3,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r6_mix025_s3,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r6_mix05_s3,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r6_mix075_s3,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r6_kda_s3,     mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r6_gates_s3,   mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.001, gates_only: true, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r12_mix0_s3,   mix: 0.0,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r12_mix05_s3,  mix: 0.5,  kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r12_mix075_s3, mix: 0.75, kernel: gdn, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}
+  - {name: r12_kda_s3,    mix: 0.0,  kernel: kda, imgsz: 1280, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, seed: 3}

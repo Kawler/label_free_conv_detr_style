@@ -1,0 +1,14 @@
+# Environment used for the paper (ROCm build of PyTorch on the AMD cards).
+# Exact pins where the paper depends on them; otherwise minimum tested versions.
+ultralytics==8.4.191
+flash-linear-attention        # GDN chunked delta-rule Triton kernels (fla-org)
+triton
+torch>=2.3                    # ROCm build on gfx906 / gfx1100
+pycocotools
+numpy
+onnx                          # ONNX export path (edge section)
+
+# Edge-device evaluation runs on the tablet (OnePlus Pad 2, SM8650):
+#   ai-edge-litert==2.3.2 with Qualcomm QNN compiler plugin 0.1.0
+#   executorch==1.5.1 (XNNPACK, Vulkan)
+#   tensorflow 2.x (legacy TFLite GPU comparison)

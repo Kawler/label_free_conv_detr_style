@@ -1,0 +1,11 @@
+# Пилотная сетка v3: интерфейс = ВЫХОД AIFI (в ultralytics 8.4 AIFI –
+# отдельный слой шейки model.11, его выход доходит до детекций через замороженные
+# FPN/PAN/декодер). Полная разморозка заменённого модуля: probe6 дал rel-MSE
+# 0,65→0,20 и mAP50 0,030 выше учителя 0,0288. Ячейки: sweep mix + KDA + gates-only.
+cells:
+  - {name: p3_mix0_full,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001}
+  - {name: p3_mix025_full,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001}
+  - {name: p3_mix05_full,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001}
+  - {name: p3_mix075_full,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001}
+  - {name: p3_mix0_kda,     mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.0001}
+  - {name: p3_mix0_gates,   mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000, interface: aifi, lr: 0.001, gates_only: true}

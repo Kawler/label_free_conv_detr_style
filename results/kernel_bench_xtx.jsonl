@@ -1,0 +1,3 @@
+{"N": 400, "sdpa_math_ms": 0.14, "sdpa_math_GFLOPs": 1159.5, "sdpa_flex_ms": 0.04, "sdpa_flex_GFLOPs": 3722.6, "chunk_ms": 0.42, "chunk_GFLOPs": 30.9, "recurrent_ms": 0.31, "recurrent_GFLOPs": 42.5, "device": "AMD Radeon RX 7900 XTX"}
+{"N": 1600, "sdpa_math_ms": 1.0, "sdpa_math_GFLOPs": 2621.8, "sdpa_flex_ms": 0.15, "sdpa_flex_GFLOPs": 17032.2, "chunk_ms": 0.45, "chunk_GFLOPs": 116.4, "recurrent_ms": 1.45, "recurrent_GFLOPs": 36.1, "device": "AMD Radeon RX 7900 XTX"}
+{"N": 6400, "sdpa_math_ms": 12.55, "sdpa_math_GFLOPs": 3341.9, "sdpa_flex_ms": 0.84, "sdpa_flex_GFLOPs": 49982.1, "chunk_ms": 1.17, "chunk_GFLOPs": 178.7, "recurrent_ms": 3.04, "recurrent_GFLOPs": 68.9, "device": "AMD Radeon RX 7900 XTX"}

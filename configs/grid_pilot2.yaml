@@ -1,0 +1,7 @@
+# Пилотная сетка v2 (после фикса BN-режима и выбора интерфейса=выход головы).
+cells:
+  - {name: pilot2_mix0_gdn,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot2_mix025_gdn,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot2_mix05_gdn,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot2_mix075_gdn,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot2_mix0_kda,    mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000}

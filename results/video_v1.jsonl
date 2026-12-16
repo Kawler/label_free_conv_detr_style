@@ -1,0 +1,11 @@
+{"mAP50": 0.3258, "latency_ms": 32.8, "vram_gb": 0.45, "frames": 2846, "tag": "mot_teacher_ff", "imgsz": 640, "mix": null}
+{"mAP50": 0.3265, "latency_ms": 33.8, "vram_gb": 0.54, "frames": 2846, "tag": "mot_teacher_buf4", "imgsz": 640, "mix": null}
+{"mAP50": 0.3271, "latency_ms": 38.6, "vram_gb": 0.89, "frames": 2846, "tag": "mot_teacher_buf8", "imgsz": 640, "mix": null}
+{"mAP50": 0.3286, "latency_ms": 33.5, "vram_gb": 0.45, "frames": 2846, "tag": "mot_gdn_ff", "imgsz": 640, "mix": 0.5}
+{"mAP50": 0.3285, "latency_ms": 33.4, "vram_gb": 0.45, "frames": 2846, "tag": "mot_gdn_stream", "imgsz": 640, "mix": 0.5}
+{"state_norms_20fr": [22.1, 23.31, 23.11, 23.24, 22.87, 22.6], "max_drift_vs_scratch": 0.0048, "tag": "stability_gdn_stream"}
+{"mAP50": 0.2291, "latency_ms": 78.4, "vram_gb": 0.6, "frames": 2846, "tag": "mot_teacher_ff", "imgsz": 1280, "mix": null}
+{"mAP50": 0.2306, "latency_ms": 102.7, "vram_gb": 2.32, "frames": 2846, "tag": "mot_teacher_buf4", "imgsz": 1280, "mix": null}
+{"mAP50": 0.2311, "latency_ms": 171.9, "vram_gb": 7.83, "frames": 2846, "tag": "mot_teacher_buf8", "imgsz": 1280, "mix": null}
+{"mAP50": 0.225, "latency_ms": 78.3, "vram_gb": 0.6, "frames": 2846, "tag": "mot_gdn_ff", "imgsz": 1280, "mix": 0.5}
+{"mAP50": 0.225, "latency_ms": 80.4, "vram_gb": 0.6, "frames": 2846, "tag": "mot_gdn_stream", "imgsz": 1280, "mix": 0.5}

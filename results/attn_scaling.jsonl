@@ -1,0 +1,7 @@
+{"op": "self_attn", "res": "640", "N": 400, "sdpa_ms": 0.3, "sdpa_tflops": 541.7, "gdn_chunk_ms": 0.6, "gdn_stream_ms": 0.8, "buf8_sdpa_ms": 9.5, "device": "AMD Radeon VII"}
+{"op": "self_attn", "res": "1280", "N": 1600, "sdpa_ms": 2.1, "sdpa_tflops": 1238.89, "gdn_chunk_ms": 0.6, "gdn_stream_ms": 3.4, "buf8_sdpa_ms": 127.5, "device": "AMD Radeon VII"}
+{"op": "self_attn", "res": "1920", "N": 3600, "sdpa_ms": 14.1, "sdpa_tflops": 940.83, "gdn_chunk_ms": 0.8, "gdn_stream_ms": 8.2, "buf8_sdpa_ms": "OOM>16GB", "device": "AMD Radeon VII"}
+{"op": "self_attn", "res": "4K", "N": 8040, "sdpa_ms": 55.5, "sdpa_tflops": 1193.24, "gdn_chunk_ms": 1.7, "gdn_stream_ms": 18.6, "buf8_sdpa_ms": "OOM>16GB", "device": "AMD Radeon VII"}
+{"op": "cross_attn", "res": "640", "kv": 8400, "sdpa_ms": 2.3, "sdpa_tflops": 1104.76, "device": "AMD Radeon VII"}
+{"op": "cross_attn", "res": "1920", "kv": 42600, "sdpa_ms": 16.3, "sdpa_tflops": 805.24, "device": "AMD Radeon VII"}
+{"op": "cross_attn", "res": "4K", "kv": 170160, "sdpa_ms": 62.3, "sdpa_tflops": 839.66, "device": "AMD Radeon VII"}

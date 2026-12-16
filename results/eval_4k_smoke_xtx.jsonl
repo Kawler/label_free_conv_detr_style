@@ -1,0 +1,1 @@
+{"mode": "teacher_ff", "imgsz": [800, 640], "n": 30, "mAP50": 0.2922, "latency_ms": 66.6, "vram_gb": 0.51}

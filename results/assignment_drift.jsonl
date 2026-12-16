@@ -1,0 +1,7 @@
+{"kind": "noise", "sigma": 0.005, "imgsz": 640, "n_img": 100, "head_nmse": 0.32678664184634393, "n_pair": 92.02, "per_index_iou": 0.9129094922542572, "class_flip": 0.05617945244535804, "retention": 1.0}
+{"kind": "noise", "sigma": 0.01, "imgsz": 640, "n_img": 100, "head_nmse": 0.45870312084171383, "n_pair": 91.98, "per_index_iou": 0.8541769704222679, "class_flip": 0.10185505216941237, "retention": 1.0}
+{"kind": "noise", "sigma": 0.02, "imgsz": 640, "n_img": 100, "head_nmse": 0.5987227132920736, "n_pair": 91.93, "per_index_iou": 0.7657147347927094, "class_flip": 0.1559532107785344, "retention": 1.0}
+{"kind": "noise", "sigma": 0.05, "imgsz": 640, "n_img": 100, "head_nmse": 0.7558355594224977, "n_pair": 91.75, "per_index_iou": 0.6382312500476837, "class_flip": 0.24215698674321173, "retention": 1.0}
+{"kind": "noise", "sigma": 0.1, "imgsz": 640, "n_img": 100, "head_nmse": 0.8060104608227138, "n_pair": 91.45, "per_index_iou": 0.5477807582914829, "class_flip": 0.29356750696897504, "retention": 1.0}
+{"kind": "naive_swap", "sigma": 0.0, "imgsz": 640, "n_img": 100, "head_nmse": 0.9378581745605793, "n_pair": 90.73, "per_index_iou": 0.23606282763183117, "class_flip": 0.48740302756428716, "retention": 0.9965796762704849}
+{"kind": "mix05_ft", "sigma": 0.0, "imgsz": 640, "n_img": 100, "head_nmse": 0.9360500206305776, "n_pair": 91.14, "per_index_iou": 0.3288606767728925, "class_flip": 0.44902738742530346, "retention": 1.0}

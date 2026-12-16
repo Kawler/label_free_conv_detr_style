@@ -1,0 +1,8 @@
+# Пилотная сетка (VII, 640px): валидация метода до дорогих 1280px-прогонов.
+# mix – доля softmax-голов в AIFI; kernel – линейный механизм в остальных головах.
+cells:
+  - {name: pilot_mix0_gdn,    mix: 0.0,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot_mix025_gdn,  mix: 0.25, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot_mix05_gdn,   mix: 0.5,  kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot_mix075_gdn,  mix: 0.75, kernel: gdn, imgsz: 640, epochs: 2, limit: 1000}
+  - {name: pilot_mix0_kda,    mix: 0.0,  kernel: kda, imgsz: 640, epochs: 2, limit: 1000}

@@ -1,0 +1,6 @@
+{"mode": "teacher_ff", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": 328.7, "vram_gb": 3.21}
+{"mode": "teacher_ffsdpa", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": 329.2, "vram_gb": 3.21}
+{"mode": "teacher_kv8", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": 980.4, "vram_gb": 1.46}
+{"mode": "teacher_buf8", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": null, "vram_gb": null, "note": "OOM>15GB"}
+{"mode": "gdn_ff", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": 325.3, "vram_gb": 2.57}
+{"mode": "gdn_stream", "imgsz": [3584, 2144], "tokens": 7504, "device": "AMD Radeon VII", "latency_ms": 339.0, "vram_gb": 2.57}

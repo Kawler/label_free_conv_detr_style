@@ -1,0 +1,15 @@
+{"tag": "coco_mix05_640", "maxDets": 100, "AP": 0.2026, "AP50": 0.3626, "AP_s": 0.1107}
+{"tag": "coco_mix05_640", "maxDets": 300, "AP": 0.2026, "AP50": 0.3632, "AP_s": 0.1108}
+{"tag": "coco_mix05_640", "maxDets": 1000, "AP": 0.2026, "AP50": 0.3632, "AP_s": 0.1108}
+{"tag": "coco_mix0_1280", "maxDets": 100, "AP": 0.1488, "AP50": 0.3005, "AP_s": 0.1043}
+{"tag": "coco_mix0_1280", "maxDets": 300, "AP": 0.1488, "AP50": 0.3011, "AP_s": 0.1044}
+{"tag": "coco_mix0_1280", "maxDets": 1000, "AP": 0.1488, "AP50": 0.3011, "AP_s": 0.1044}
+{"tag": "coco_mix0_640", "maxDets": 100, "AP": 0.2014, "AP50": 0.3612, "AP_s": 0.1106}
+{"tag": "coco_mix0_640", "maxDets": 300, "AP": 0.2014, "AP50": 0.3614, "AP_s": 0.1108}
+{"tag": "coco_mix0_640", "maxDets": 1000, "AP": 0.2014, "AP50": 0.3614, "AP_s": 0.1108}
+{"tag": "coco_teacher_1280", "maxDets": 100, "AP": 0.1441, "AP50": 0.29, "AP_s": 0.0983}
+{"tag": "coco_teacher_1280", "maxDets": 300, "AP": 0.1441, "AP50": 0.2903, "AP_s": 0.0985}
+{"tag": "coco_teacher_1280", "maxDets": 1000, "AP": 0.1441, "AP50": 0.2903, "AP_s": 0.0985}
+{"tag": "coco_teacher_640", "maxDets": 100, "AP": 0.2024, "AP50": 0.3619, "AP_s": 0.1095}
+{"tag": "coco_teacher_640", "maxDets": 300, "AP": 0.2024, "AP50": 0.3624, "AP_s": 0.1096}
+{"tag": "coco_teacher_640", "maxDets": 1000, "AP": 0.2024, "AP50": 0.3624, "AP_s": 0.1096}

@@ -1,0 +1,2 @@
+{"mode": "teacher_ff", "imgsz": [3584, 2144], "n": 548, "mAP50": 0.0082, "latency_ms": 91.2, "vram_gb": 3.25}
+{"mode": "gdn_ff", "imgsz": [3584, 2144], "n": 548, "mAP50": 0.0078, "latency_ms": 90.6, "vram_gb": 2.34}

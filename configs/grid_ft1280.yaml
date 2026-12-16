@@ -1,0 +1,8 @@
+# Сетка 1280px с дообученным учителем: латентный выигрыш (AIFI=1600 токенов,
+# softmax O(T^2) против линейного O(T)) + trade-off доли softmax-голов.
+# 1 эпоха, 600 кадров, batch 1 + accum 4 (экономия VRAM на VII).
+cells:
+  - {name: ft12_mix0_full,   mix: 0.0,  kernel: gdn, imgsz: 1280, epochs: 1, limit: 600, batch: 1, accum: 4, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, timeout_eval_s: 3600}
+  - {name: ft12_mix05_full,  mix: 0.5,  kernel: gdn, imgsz: 1280, epochs: 1, limit: 600, batch: 1, accum: 4, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, timeout_eval_s: 3600}
+  - {name: ft12_mix075_full, mix: 0.75, kernel: gdn, imgsz: 1280, epochs: 1, limit: 600, batch: 1, accum: 4, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, timeout_eval_s: 3600}
+  - {name: ft12_mix0_kda,    mix: 0.0,  kernel: kda, imgsz: 1280, epochs: 1, limit: 600, batch: 1, accum: 4, interface: aifi, lr: 0.0001, teacher: runs/teacher_ft_visdrone/weights/best.pt, timeout_eval_s: 3600}
