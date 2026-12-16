@@ -2,8 +2,7 @@
 
 Code, run configurations and machine-readable logs backing every number in:
 
-> Lapukhin A.A., Ignat'yev V.D., Egoshin A.V. *Why Head-Output Distillation Fails and the
-> Recurrent State Is Inert: Label-Free Conversion of Pretrained DETR-Style Detectors to
+> Lapukhin A.A., Ignat'yev V.D., Egoshin A.V. *Label-Free Conversion of Pretrained DETR-Style Detectors to
 > Hybrid Attention.* Trudy ISP RAN/Proc. ISP RAS, 2026, vol. 38, issue 3 (part 4)
 > (submitted; pages and DOI assigned by the editors).
 
