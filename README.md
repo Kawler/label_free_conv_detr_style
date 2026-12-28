@@ -2,7 +2,8 @@
 
 Code, run configurations and machine-readable logs backing every number in:
 
-> Lapukhin A.A., Ignat'yev V.D., Egoshin A.V. *Label-Free Conversion of Pretrained DETR-Style Detectors to
+> Lapukhin A.A., Ignat'yev V.D., Egoshin A.V. *Why Head-Output Distillation Fails and the
+> Recurrent State Is Inert: Label-Free Conversion of Pretrained DETR-Style Detectors to
 > Hybrid Attention.* Trudy ISP RAN/Proc. ISP RAS, 2026, vol. 38, issue 3 (part 4)
 > (submitted; pages and DOI assigned by the editors).
 
@@ -52,7 +53,6 @@ main results are negative and mechanistic; this repository lets every claim be r
 | Sec. 5.2 and Appendix A SODA-D | `results/soda.jsonl`, `results/soda_pc.jsonl` |
 | Sec. 3.1 gate audit | `results/gate_audit.json` |
 | Sec. 4 seed variance | `results/stats_reps.md` |
-| Figures 1-3 | `scripts/make_figs_isp.py` reading `results/{video,eval,assignment_drift}.jsonl` |
 
 ## Data
 
@@ -87,10 +87,10 @@ ExecuTorch 1.5.1. See `requirements.txt`.
 7. `python scripts/gdn_export.py`, `scripts/gdn_litert.py`, `scripts/quant_fp16.py` -
    ONNX/TFLite export with the dead-TopK patch; tablet-side runs are described in the
    paper (logs in `results/tablet_bench.jsonl`).
-8. `python scripts/make_figs_isp.py`, `scripts/summarize.py` - figures and tables.
 
 ## Notes
 
 - Prorun seeds differ only by shuffle order; the teacher is a single fine-tune
   (limitation stated in the paper).
-- License: MIT.
+- License: to be chosen by the authors (the paper itself will appear under CC-BY per
+  journal policy).
