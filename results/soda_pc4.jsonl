@@ -1,0 +1,4 @@
+{"tag": "soda4c_teacher_640", "imgsz": 640, "n_det": 1217236, "AP50_Pedestrian": 0.1776, "AP50_Cyclist": 0.0687, "AP50_Car": 0.51, "AP50_Truck": 0.2377, "AP50": 0.2485}
+{"tag": "soda4c_mix05_640", "imgsz": 640, "n_det": 1219134, "AP50_Pedestrian": 0.1764, "AP50_Cyclist": 0.0657, "AP50_Car": 0.5102, "AP50_Truck": 0.2377, "AP50": 0.2475}
+{"tag": "soda4c_teacher_1280", "imgsz": 1280, "n_det": 999039, "AP50_Pedestrian": 0.1792, "AP50_Cyclist": 0.1011, "AP50_Car": 0.2946, "AP50_Truck": 0.1445, "AP50": 0.1798}
+{"tag": "soda4c_mix05_1280", "imgsz": 1280, "n_det": 1010522, "AP50_Pedestrian": 0.1771, "AP50_Cyclist": 0.1062, "AP50_Car": 0.3019, "AP50_Truck": 0.1451, "AP50": 0.1826}

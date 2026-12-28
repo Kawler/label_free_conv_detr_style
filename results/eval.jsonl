@@ -93,3 +93,9 @@
 {"tag": "g20ca", "imgsz": 640, "mix": 0.5, "kernel": "gdn", "mAP50": 0.3781, "mAP50-95": 0.2162, "latency_ms": 19.0, "vram_gb": 0.49}
 {"tag": "g20ca2", "imgsz": 640, "mix": 0.5, "kernel": "gdn", "mAP50": 0.3763, "mAP50-95": 0.2158, "latency_ms": 32.7, "vram_gb": 0.45}
 {"tag": "g20cams", "imgsz": 640, "mix": 0.5, "kernel": "gdn", "mAP50": 0.3947, "mAP50-95": 0.2279, "latency_ms": 33.4, "vram_gb": 0.45}
+{"tag": "teacher_ft_640_xtx", "imgsz": 640, "mix": null, "kernel": "gdn", "mAP50": 0.4334, "mAP50-95": 0.2529, "latency_ms": 16.8, "vram_gb": 0.34}
+{"tag": "teacher_ft_1280_xtx", "imgsz": 1280, "mix": null, "kernel": "gdn", "mAP50": 0.3377, "mAP50-95": 0.1755, "latency_ms": 21.0, "vram_gb": 0.57}
+{"tag": "naive_ft_640_xtx", "imgsz": 640, "mix": 0.0, "kernel": "gdn", "mAP50": 0.3891, "mAP50-95": 0.225, "latency_ms": 17.4, "vram_gb": 0.4}
+{"tag": "naive_ft_1280_xtx", "imgsz": 1280, "mix": 0.0, "kernel": "gdn", "mAP50": 0.2731, "mAP50-95": 0.1431, "latency_ms": 21.5, "vram_gb": 0.5}
+{"tag": "ft6_mix05_full_xtx", "imgsz": 640, "mix": 0.5, "kernel": "gdn", "mAP50": 0.434, "mAP50-95": 0.2536, "latency_ms": 17.7, "vram_gb": 0.49}
+{"tag": "ft12_mix05_full_xtx", "imgsz": 1280, "mix": 0.5, "kernel": "gdn", "mAP50": 0.341, "mAP50-95": 0.1767, "latency_ms": 21.8, "vram_gb": 0.62}
